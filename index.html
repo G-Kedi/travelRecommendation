@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>travel recommendation</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="#" class="logo">TravelBloom</a>
+      </div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html" class="active">home</a></li>
+          <li><a href="about_us.html">about us</a></li>
+          <li><a href="contact_us.html">contact us</a></li>
+        </ul>
+        <div class="search-box">
+          <input
+            type="text"
+            name="searchInput"
+            id="searchInput"
+            placeholder="Enter a destination or keyword"
+          />
+          <label for="searchInput"
+            ><i class="ph ph-magnifying-glass"></i>
+          </label>
+
+          <button id="searchBtn">Search</button>
+          <button id="clearInputBtn">Clear</button>
+        </div>
+      </nav>
+    </header>
+    <section class="hero-section">
+      <div class="hero-content">
+        <h1>Explore Dream Destination</h1>
+        <p>
+          Discover the world through a seamless and interactive travel
+          experience. Find destinations, explore cities, and plan unforgettable
+          journeys effortlessly.
+        </p>
+        <a href="" class="cta">Book Now</a>
+      </div>
+      <div class="social-icons">
+        <a href=""><i class="ph-fill ph-twitter-logo"></i></a>
+        <a href=""><i class="ph-fill ph-facebook-logo"></i></a>
+        <a href=""><i class="ph-fill ph-instagram-logo"></i></a>
+        <a href=""><i class="ph-fill ph-youtube-logo"></i></a>
+      </div>
+      <section id="resultSection">
+        <h2>Search Results</h2>
+        <div id="resultDiv"></div>
+      </section>
+    </section>
+
+    <script type="module" src="travel_recommendation.js"></script>
+  </body>
+</html>
